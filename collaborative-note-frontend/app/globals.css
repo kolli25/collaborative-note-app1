@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #0d1117;
+  --bg-gradient: linear-gradient(135deg, #0a192f 0%, #112240 100%);
+  --sidebar-bg: #f8fafc;
+  --sidebar-border: #e2e8f0;
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --text-muted: #9ca3af;
+  --primary: #3b82f6;
+}
+
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #555 transparent;
+  overflow-x: hidden;
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 0;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #666;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html,
+body {
+  overflow-x: hidden; 
+  overflow-y: hidden; 
+  scroll-behavior: smooth;
+  background-color: #111827; 
+}
+
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.5); 
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.8);
+}
+
+
+@keyframes fade {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+.animate-pulse {
+  animation: fade 0.5s ease-in-out alternate infinite;
+}
